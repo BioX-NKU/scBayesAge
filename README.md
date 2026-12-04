@@ -7,7 +7,7 @@ Single-cell DNA methylation (scDNAm) clocks offer opportunities to investigate t
 ## Workflow
 
 <div align="center">
-  <img src="Framework.png" width="80%">
+  <img src="framework.png" width="80%">
 </div>
 
 ## Project structure
